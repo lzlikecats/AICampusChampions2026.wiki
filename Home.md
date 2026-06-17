@@ -1,3 +1,5 @@
-Welcome to the AICampusChampions2026 wiki!
+## Welcome to the AICampusChampions2026 wiki! 
+### All class reading notes will be found here.
 
-This is the new wiki home page
+
+
