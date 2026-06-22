@@ -1,4 +1,4 @@
-##Reading 1: On the opportunities and risks of foundation models 
+## Reading 1: On the opportunities and risks of foundation models 
 
 1: How do Bommasani et al. define a "foundation model"? What two properties are central to the definition?
 A foundation model is any model that is trained on broad data that can be adapted to a wide range of downstream tasks. 
