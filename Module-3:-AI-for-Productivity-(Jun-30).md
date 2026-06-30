@@ -1,4 +1,4 @@
-Reading: Noy, S., & Zhang, W. (2023). Experimental evidence on the productivity effects of generative AI.
+## Reading: Noy, S., & Zhang, W. (2023). Experimental evidence on the productivity effects of generative AI.
 
 Q1: What type of tasks were used in the Noy & Zhang experiment? Are these tasks representative of the most cognitively demanding work in your professional role?
 
