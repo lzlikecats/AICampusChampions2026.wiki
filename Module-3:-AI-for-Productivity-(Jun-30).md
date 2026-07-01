@@ -17,5 +17,22 @@ Q4: What is one methodological limitation of this study that would affect your c
 --The results on job satisfaction and self-efficacy may not reflect on every occupation and personnel. People have different attitudes and experience regarding AI, we can't suppose all people are in favor of utilizing AI in their work. 
 
 
+## Reading: Dell'Acqua, et al. (2026) Navigating Jagged Technological Frontier
 
+Q1: What is the 'jagged frontier' and why is it 'jagged' rather than a smooth capability boundary?
+
+--"Jagged frontier" was used to describe the uneven impact of artificial intelligence (AI) capabilities. Because generative AI
+improves performance for some tasks but worsens it for others. The capability of AI is evolving but not fully understood. However, the boundary is irregular and non-obvious.
+
+Q2: How did Dell'Acqua et al. identify which tasks were 'inside' vs. 'outside' the frontier experimentally? What implications does this classification method have for practitioners who cannot run experiments?
+
+--They designed the beyond-the-frontier task in collaboration with BCG (the consulting company, using as a starting point the type of business
+cases that BCG uses for its highly competitive job interviews, creating a task at which knowledge workers would excel but AI would struggle. 
+
+Q3: What does the 'centaur' collaboration style mean in this paper? What does the 'cyborg' style mean? Which is more appropriate for the task you will complete in Task 2?
+
+--
+
+Q4: The paper found performance degradation for AI-assisted workers on outside- frontier tasks. What cognitive mechanism do the authors propose to explain this? Do you find the explanation convincing?
+ 
 
