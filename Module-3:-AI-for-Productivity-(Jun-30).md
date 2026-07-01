@@ -33,6 +33,12 @@ Q3: What does the 'centaur' collaboration style mean in this paper? What does th
 
 --The two concepts are not introduced in this paper. They are discussed in a different paper: Randazzo S, Lifshitz H, Kellogg KC, Dell Acqua F, Mollick E, Candelon F, Lakhani KR (2025b) Cyborgs, centaurs and self-automators: The three modes of human–GenAI knowledge work and their implications for skilling and the future of expertise. Working Paper No. 26-036, Harvard Business School, Boston. 
 
+# Centaurs
+A Centaur is a knowledge worker who remains firmly in control of the work and uses GenAI only for targeted assistance. The human determines both what should be done and how it should be done, while AI acts as a resource for background information, methods, brainstorming, or editing. This collaboration mode is called Directed Co-Creation.
+
+# Cyborgs
+A Cyborg is a knowledge worker who integrates GenAI into nearly every stage of the workflow. The human and AI engage in an ongoing conversation where the human continuously evaluates, questions, corrects, and improves AI outputs. Rather than simply accepting AI's responses, the human actively collaborates with it throughout problem framing, analysis, recommendation, evaluation, and reporting. This process is called Fused Co-Creation.
+
 Q4: The paper found performance degradation for AI-assisted workers on outside- frontier tasks. What cognitive mechanism do the authors propose to explain this? Do you find the explanation convincing?
 
 --Outside the frontier tasks are the areas outside the capability of generative AI. Thus, when tasks fall into these areas, generative AI would harm the work performance. 
