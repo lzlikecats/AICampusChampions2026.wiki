@@ -39,6 +39,8 @@ A Centaur is a knowledge worker who remains firmly in control of the work and us
 # Cyborgs
 A Cyborg is a knowledge worker who integrates GenAI into nearly every stage of the workflow. The human and AI engage in an ongoing conversation where the human continuously evaluates, questions, corrects, and improves AI outputs. Rather than simply accepting AI's responses, the human actively collaborates with it throughout problem framing, analysis, recommendation, evaluation, and reporting. This process is called Fused Co-Creation.
 
+In short, Cyborgs work with AI as a continuous collaborator, while Centaurs work through their own expertise and use AI as an occasional assistant. According to the study, Centaurs achieved the highest task accuracy, whereas Cyborgs developed stronger AI interaction skills.
+
 Q4: The paper found performance degradation for AI-assisted workers on outside- frontier tasks. What cognitive mechanism do the authors propose to explain this? Do you find the explanation convincing?
 
 --Outside the frontier tasks are the areas outside the capability of generative AI. Thus, when tasks fall into these areas, generative AI would harm the work performance. 
