@@ -31,8 +31,10 @@ cases that BCG uses for its highly competitive job interviews, creating a task a
 
 Q3: What does the 'centaur' collaboration style mean in this paper? What does the 'cyborg' style mean? Which is more appropriate for the task you will complete in Task 2?
 
---
+--The two concepts are not introduced in this paper. They are discussed in a different paper: Randazzo S, Lifshitz H, Kellogg KC, Dell Acqua F, Mollick E, Candelon F, Lakhani KR (2025b) Cyborgs, centaurs and self-automators: The three modes of human–GenAI knowledge work and their implications for skilling and the future of expertise. Working Paper No. 26-036, Harvard Business School, Boston. 
 
 Q4: The paper found performance degradation for AI-assisted workers on outside- frontier tasks. What cognitive mechanism do the authors propose to explain this? Do you find the explanation convincing?
+
+--Outside the frontier tasks are the areas outside the capability of generative AI. Thus, when tasks fall into these areas, generative AI would harm the work performance. 
  
 
