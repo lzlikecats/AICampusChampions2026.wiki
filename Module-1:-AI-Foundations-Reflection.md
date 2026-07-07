@@ -1,3 +1,7 @@
+<p><img src="https://images.ctfassets.net/ub3bwfd53mwy/6PhlUjXZqaHqu6LqJ5G3X3/ee400fdfaf784e3d530a212ce3453c48/1_Image.jpg?w=750" width=500>
+
+**Image credit:** [[Kaelee Nelson]]((https://www.pawlicy.com/author/kaelee-nelson/)). [Pawlicy.com](https://www.pawlicy.com/).
+
 ## Reading 1: On the opportunities and risks of foundation models 
 
 1: How do Bommasani et al. define a "foundation model"? What two properties are central to the definition?
