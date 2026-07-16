@@ -55,11 +55,11 @@ your annotations feed directly into the task templates below.
 **Key terms — write your own definition after reading:** <br>
 | Term | Your definition (in your own words) |
 | :-- | :-- |
-| **AI RMF Core functions <br> (GOVERN, MAP, MEASURE, MANAGE)** |   |
-| **AI trustworthiness properties** ||
-| **AI actor** |  |
-|**Risk management** | |
-| **Principles=based governance** | |
+| **AI RMF Core functions <br> (GOVERN, MAP, MEASURE, MANAGE)** |  GOVERN: This is a cross-cutting function that applies to all stages of an organization's AI risk management process; MAP: This function establishes the context to frame risks related to an AI system; MEASURE: This function employs quantitative, qualitative, or mixed-method tools to analyze, assess, and monitor AI risk and related impacts; MANAGE: This function involves prioritizing and acting upon risks based on assessments from the MAP and MEASURE functions |
+| **AI trustworthiness properties** | NIST identifies seven key characteristics: Valid and Reliable; safe; Secure and Resilient; acountable and transparant; Explainable and Interpretable; privacy enhanced; fair with harmful bias managed|
+| **AI actor** | An AI actor is defined broadly as any individual or organization playing an active role in the AI system lifecycle, including development and end users |
+|**Risk management** | Risk management refers to "coordinated activities to direct and control an organization with regard to risk".|
+| **Principles=based governance** | Principles-based governance uses a systematic normative reflection based on a framework of interdependent values and principles to guide responsible AI use. |
 
 ### Reading 2: [UNESCO Recommendation on the Ethics of Artificial Intelligence](https://unesdoc.unesco.org/ark:/48223/pf0000381137) — Executive Summary (2021)
 
@@ -92,11 +92,11 @@ institution's current AI guidance?
 
 | Term | Your definition (in your own words) |
 | :-- | :-- |
-| **Multi-stakeholder governance** | |
-| **Human rights-based AI governance** | |
-| **Right to privacy (UNESCO framing)**| |
-| **Meaningful human oversight** | |
-| **Equity in AI benefit distribution** |  |
+| **Multi-stakeholder governance** | This model aims to enable these diverse actors to take shared responsibility for AI through global dialogue, ensuring that benefits are shared by all and contribute to sustainable development.|
+| **Human rights-based AI governance** | This framing positions human dignity and international human rights law as the foundational "compass" for guiding AI technologies. |
+| **Right to privacy (UNESCO framing)**| In the UNESCO framework, privacy is not merely a technical data protection issue but a "right essential to the protection of human dignity, human autonomy and human agency.|
+| **Meaningful human oversight** | Meaningful oversight ensures that an AI system never replaces ultimate human responsibility and accountability.|
+| **Equity in AI benefit distribution** | This principle mandates that the benefits of AI technology be available and accessible to all, regardless of geographic or socio-economic status. |
 
 
 ***
@@ -133,47 +133,45 @@ What is the most common gap across all three?
 **Policy Evaluation — Six-Dimension Rubric (complete for each institution):** <br>
 | INSTITUTION A (name/type): Dimension 1 — SCOPE (1–5): ___ Justification: Dimension 2 — CLARITY (1–5): ___ Justification: Dimension 3 — ENFORCEMENT (1–5): ___ Justification: Dimension 4 — STUDENT PROTECTIONS (1–5): ___ Justification: Dimension 5 — FACULTY/STAFF RIGHTS (1–5): ___ Justification: Dimension 6 — UPDATE CADENCE (1–5): ___ Justification:|
 | :-- |
-| <br> |
-| <br> |
-| <br> |
-| <br> |
-| <br> |
-| <br> |
-| <br> |
+| <br> University of Arizona|
+| <br> Scope (3/5): Covers students, faculty, and staff but fails to explicitly include contractors or third-party vendors in its primary guidelines.|
+| <br> Clarity (4/5): The "Red-Yellow-Green model" provides a clear visual and practical framework for instructors to define allowed vs. prohibited uses.|
+| <br> Enforcement (4/5): Features a centralized Office of Responsible AI and clearly ties violations to the existing Code of Academic Integrity.|
+| <br> Student Protections (3/5): Focuses heavily on misconduct and integrity rather than procedural rights for students, such as a right to transparency about AI-driven decisions affecting their records.|
+| <br> Faculty Rights (4/5): Strongly encourages instructors to set their own expectations, preserving pedagogical autonomy.|
+| <br> Update Cadence (2/5): While specific college policies show recent revisions (Nov 2024), there is no stated institutional commitment to an annual review.|
 | <br> |
 
 | INSTITUTION B (name/type): [same six dimensions] |
 | :-- |
-| <br> |
-| <br> |
-| <br> |
-| <br> |
-| <br> |
-| <br> |
-| <br> |
+| <br> University of Michigan|
+| <br> Scope (3/5): Limited to students and "instructors/faculty"; contractor coverage is missing from the provided text.|
+| <br> Clarity (5/5): Provides the most precise examples, distinguishing between permitted (grammar checks, idea generation) and prohibited (writing entire sentences/paragraphs) uses.|
+| <br> Enforcement (3/5): Responsibility is decentralized to individual schools and colleges, which may lead to inconsistent application across the university.|
+| <br> Student Protections (4/5): Offers a significant protection by banning unreliable AI detection tools, shielding students from false accusations of plagiarism.|
+| <br> Faculty Rights (5/5): Explicitly grounds its policy in academic freedom, asserting that faculty are "disciplinary experts" responsible for pedagogical methodologies.|
+| <br> Update Cadence (2/5): Notes that policies are "provisional," but lacks a specific review date or scheduled update cycle.|
 | <br> |
 
 | INSTITUTION C (name/type): [same six dimensions] |
 | :-- |
-| <br> |
-| <br> |
-| <br> |
-| <br> |
-| <br> |
-| <br> |
-| <br> |
+| <br> University of Minnesota|
+| <br> Scope (3/5): Covers students, faculty, and staff but does not explicitly address the contractor gap|
+| <br> Clarity (5/5): Uses highly granular syllabus templates that define specific tasks and practices (e.g., debugging vs. summarizing), leaving little room for ambiguity.|
+| <br> Enforcement (4/5): Centralizes enforcement through the Office of Community Standards and provides instructors with specific grading discretion for violations.|
+| <br> Student Protections (5/5): The most robust in this category; it mandates the use of vetted tools for data privacy and prohibits uploading student work to AI without explicit written consent.|
+| <br> Faculty Rights (5/5): Protects faculty copyright by prohibiting students from inputting slides or lectures into AI and ensures instructors retain grading discretion.|
+| <br> Update Cadence (3/5): Explicitly states the policy is "subject to revision at any point" throughout the semester to keep pace with technology, though a fixed 12-month review is not mandated.|
 | <br> |
 
 | 200-word synthesis — strongest policy and most common gap: |
 | :-- |
+| <br> The University of Minnesota policy is the strongest overall because it balances instructional clarity with the most robust institutional protections. It explicitly mandates vetted, licensed tools to ensure data privacy and strictly prohibits instructors from uploading student work into AI systems without explicit written consent.|
+| <br>  Uniquely, it also safeguards faculty intellectual property by forbidding students from inputting lecture slides or assignment prompts into unvetted platforms. While the University of Michigan provides significant protection by banning unreliable AI detection tools, and the University of Arizona offers a clear "Red-Yellow-Green" syllabus model for pedagogical transparency, Minnesota’s multi-layered approach to privacy and IP rights is industry-leading.|
+| <br> The most common gap across all three institutions is the lack of a mandated update cadence. Despite Michigan and Minnesota acknowledging that policies are "provisional" and "subject to change," none commit to a fixed 12-month review cycle, which is vital given the pace of AI evolution.|
+| <br> Furthermore, none of the policies explicitly extend their scope to cover contractors or third-party vendors, leaving a potential vulnerability in institutional governance. Addressing these gaps is essential for ensuring institutional security remains as dynamic as the technology itself.|
 | <br> |
-| <br> |
-| <br> |
-| <br> |
-| <br> |
-| <br> |
-| <br> |
-| <br> |
+
 
 | Guidance Hints |
 | :-- |
