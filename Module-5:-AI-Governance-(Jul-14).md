@@ -248,40 +248,40 @@ bodies.</td>
 **Position Paper Structured Outline:** <br>
 | Policy question selected (circle): (A) Student disclosure, (B) AI authorship , (C) Vendor restrictions |
 | :-- |
-| <br> |
+| <br>  C Vendor restrictions|
 
 | OPENING SENTENCE — your position (falsifiable claim): |
 | :-- |
-| <br> |
+| <br> Yes, universities must restrict which AI vendors faculty use with student data, even at the cost of pedagogical innovation, to ensure institutional compliance and protect students from data exploitation.|
 | <br> |
 
 | EVIDENCE BLOCK 1 — source + specific finding supporting your position: |
 | :-- |
-| <br> |
-| <br> |
-| <br> |
+| <br> UNESCO’s framework asserts that student data must not be subject to "misuse, misappropriation or criminal exploitation, including for commercial purposes".|
+| <br> It mandates that AI actors remain "accountable" through "privacy by design" and "privacy impact assessments".|
+| <br> Without centralizing vendor selection, universities cannot provide the "adequate oversight" required to meet these international ethical standards|
 
 | EVIDENCE BLOCK 2 — second source + different type of support: |
 | :-- |
-| <br> |
-| <br> |
-| <br> |
+| <br> University policy, like that of the University of Minnesota, encourages using "licensed Generative AI tools" because they are "vetted for accessibility and data privacy".|
+| <br> The policy warns that "third-party tools" outside formal agreements often fail to meet these standards.|
+| <br> Thus, restriction acts as a critical mechanism for maintaining institutional security and student safety.|
 
 | STRONGEST COUNTERARGUMENT (steel-man the opposing view): |
 | :-- |
-| <br> |
-| <br> |
+| <br> Opponents argue that restrictions stifle academic freedom and pedagogical innovation, preventing faculty from using specialized AI tools that could transform learning. |
+| <br> They contend that slow vetting processes create a "knowledge divide," placing students at a competitive disadvantage compared to peers in less-regulated environments where rapid experimentation is prioritized over bureaucratic oversight. |
 | <br> |
 
 | REBUTTAL — why your position is more defensible despite the counterargument: |
 | :-- |
-| <br> |
-| <br> |
-| <br> |
+| <br> While innovation is vital, the "Right to Privacy" is a fundamental value essential to "human autonomy and agency".|
+| <br> Unlike pedagogical strategies, the "safety risks" of unvetted data ingestion are often "irreversible," potentially exposing students to "mass surveillance" or permanent misuse.|
+| <br> Protecting students from being "objectified" by unaccountable vendors must therefore take precedence over the benefits of unvetted experimentation.|
 
 | CLOSING SENTENCE — restate position in light of your argument: |
 | :-- |
-| <br> |
+| <br> Universities should mandate vetted AI vendors because the institutional duty to prevent "irreversible" privacy harm outweighs the gains of unrestricted pedagogical autonomy.|
 | <br> |
 | <br> |
 
