@@ -208,8 +208,8 @@ conversations.</td>
 | <br>  NIST AI RMF  |  MAP 1.1  |  "Intended purposes, potentially beneficial uses, context-specific laws, norms and expectations, and prospective settings in which the AI system will be deployed are understood and documented."  |  **Transitioning from manual coding of student feedback to using a Large Language Model (LLM) to categorize learning outcomes in leadership workshops**  | Before starting the analysis, I will create a "Context Map" for the AI, documenting specific UA student leadership competencies to ensure the LLM correctly categorizes student "critical reflections" rather than applying generic sentiment analysis that might miss pedagogical nuances. |
 | <br>  NIST AI RMF  |  MAP 5.1  |  "Likelihood and magnitude of each identified impact (both potentially beneficial and harmful) based on expected use... or other data are identified and documented."  |  Utilizing an AI recommendation engine to suggest "best fit" student organizations to freshmen based on their academic profiles and interests.  | I will perform a disaggregated data audit on the AI’s recommendations to identify if certain demographic groups are being steered toward or away from specific high-impact opportunities, and I will adjust my data collection to include "impact magnitude" scores for these students.|
 | <br> UNESCO Recommendation|  Right to Privacy (Framing)  |  "Privacy, a right essential to the protection of human dignity, human autonomy and human agency, must be respected, protected and promoted throughout the life cycle of AI systems.  | Using AI to analyze student social media posts or digital footprints to assess "campus climate" for extracurricular engagement.   |  I will stop using secondary data scrapers for sentiment analysis and instead transition to a direct "opt-in" reflection platform where students explicitly consent to AI-mediated analysis of their qualitative feedback.  |
-| <br> |    |    |    |    |
-| <br> |    |    |    |    |
+| <br> UNESCO Recommendation|  Transparency and Explainability  |  “individuals should... have the option of making submissions to a designated staff member of the... institution able to review and correct the decision."  |  A student is denied a leadership award or "High Engagement" transcript notation based on an AI-driven participation threshold.  |  I will include a "Manual Review Request" link in every AI-generated participation report, designating myself as the analyst responsible for auditing the raw attendance data if a student challenges the AI’s output.  |
+| <br> UNESCO Recommendation|  Multi-stakeholder Participation  |  "Participation of different stakeholders throughout the AI system life cycle is necessary... including groups for youth and children [and] researchers and academia."  | To design a new AI model to recommend "optimum" extracurricular paths for freshmen based on their academic majors and historical success data.   | I will initiate a work group to establish a "Student Affairs Data Advisory Council" comprising five student leaders to co-design the success metrics used by the recommendation engine, ensuring their "meaningful participation" in defining what counts as a "beneficial" program.   |
 
 | Guidance Hints |
 | :-- |
@@ -218,7 +218,7 @@ conversations.</td>
 | * The 'Institutional scenario' column is where most practitioners struggle — resisting the temptation to write a general scenario ('AI is used in advising') and instead writing a specific one ('The advising center is considering using an AI tool to generate weekly check-in summaries from Starfish notes for 800 first-year students'). Specificity is what makes the operational implication actionable |
 | * The 'Operational implication for my role' column should describe what YOU would do differently — not what the institution should do abstractly. 'I would require the vendor to provide a data processing agreement before recommending this tool to my department' is an operational implication. 'The institution should be transparent' is not. |
 
-  
+ **The NIST AI Risk Management Framework is more immediately actionable for an assessment analyst because its Core functions—GOVERN, MAP, MEASURE, and MANAGE—provide a structured technical roadmap to operationalize risk management within specific extracurricular program cycles. Specifically, the MEASURE function empowers an analyst to employ "quantitative, qualitative, or mixed-method tools" to benchmark and monitor the social impacts of AI-driven engagement predictors, whereas UNESCO serves primarily as a higher-level "standard-setting instrument" for global policy. By applying NIST’s MAP function, an analyst can document the "intended purposes" and "context-specific norms" for student-facing services at the University of Arizona, directly supporting the institution's commitment to "legally sound" and "ethically grounded" AI efforts. **
 
 ### Task 3: AI Policy Position Paper — 300 Words [30 min]
 <table>
@@ -312,6 +312,46 @@ with your supervisor or committee.</td>
 7. Restricted Uses: List 3–4 specific use cases that are restricted — reference a risk category (data sensitivity, student PII, academic integrity) rather than naming specific tool brands.
 8. Disclosure Requirements: When, how, and to whom should AI use be disclosed in this unit?
 9. Review Date: Set a specific date no more than 12 months from the effective date.
+
+
+#  Dean of Students Office (DOS) AI Acceptable Use Guideline
+
+**Purpose:**
+The Dean of Students Office uses AI to improve efficiency, enhance assessment, and support data-informed decision-making while protecting student privacy, maintaining institutional integrity, and ensuring human oversight.
+
+**Scope:**
+This guideline applies to all DOS staff, student employees, contractors, and collaborators using AI for assessment, communications, reporting, student support, or administrative activities.
+
+**Key Definitions:**
+
+* AI-generated content: Content created primarily by an AI system with minimal human modification.
+* AI-assisted content: Content drafted or analyzed using AI but substantially reviewed, edited, and approved by a DOS employee.
+* Approved AI tool: An AI application reviewed and authorized by the university for institutional use and appropriate data protection.
+
+**Permitted Uses:**
+
+* Drafting reports, presentations, and communications.
+* Brainstorming survey questions and outreach materials.
+* Summarizing de-identified qualitative responses.
+* Assisting with coding, data visualization, and workflow automation using non-sensitive data.
+
+**Restricted Uses:**
+
+* Uploading student "personally identifiable information" (PII) or protected institutional data into unauthorized AI systems.
+* Using AI as the sole basis for decisions affecting student conduct, support, or services.
+* Generating official institutional reports without human verification.
+* Using AI in ways that compromise academic integrity or confidentiality.
+
+**Disclosure Requirements:**
+Staff should disclose AI assistance in assessment reports or major communications when AI substantially contributed to drafting or analysis. Final responsibility for accuracy, interpretation, and approval remains with the responsible DOS employee.
+
+**Review Date:**
+Effective: August 1, 2026 Review by: July 31, 2027
+
+
+
+
+
 
 **Unit AI Acceptable Use Guideline Template:** <br> 
 |  UNIT/COURSE/TEAM NAME: ___________________ EFFECTIVE DATE: ___________ |
