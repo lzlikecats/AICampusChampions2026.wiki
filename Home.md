@@ -1,7 +1,7 @@
 ## Welcome to my AICampusChampions2026 wiki! 
 
 
-<p><img src="https://upload.wikimedia.org/wikipedia/commons/a/a6/University_of_Arizona_mall.jpg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=original" width=500>
+<p><img src="https://github.com/lzlikecats/AICampusChampions2026/blob/main/images/UA_mall.webp" width=1000>
 
 ## About me
 
@@ -21,5 +21,10 @@ I am excited to join the AI Campus Champions Cohort 2026 and look forward to lea
 
 Here you will find all my learning experiences from the [Summer 2026 program](https://github.com/UA-AI2S/AI-Champions/wiki).
 
+Capstone Project:
 
-
+<p><img src="https://github.com/lzlikecats/AICampusChampions2026/blob/main/images/Screenshot%202026-08-07%20at%2012.09.50%20PM.png" width=1000>
+<p><img src="https://github.com/lzlikecats/AICampusChampions2026/blob/main/images/Screenshot%202026-08-07%20at%2012.10.15%20PM.png" width=1000>
+<p><img src="https://github.com/lzlikecats/AICampusChampions2026/blob/main/images/Screenshot%202026-08-07%20at%2012.10.37%20PM.png" width=1000>
+<p><img src="https://github.com/lzlikecats/AICampusChampions2026/blob/main/images/Screenshot%202026-08-07%20at%2012.11.18%20PM.png" width=1000>
+<p><img src="https://github.com/lzlikecats/AICampusChampions2026/blob/main/images/Screenshot%202026-08-07%20at%2012.11.40%20PM.png" width=1000>
