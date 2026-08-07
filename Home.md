@@ -1,7 +1,7 @@
 ## Welcome to my AICampusChampions2026 wiki! 
 ### All class reading notes will be found here.
 
-![UA Mall](images/campus_overview.jpeg)
+<p><img src="images/campus_overview.jpeg">
 
 ![UofA Mall](images/my%20image.png)
 
