@@ -1,17 +1,23 @@
 ## Welcome to my AICampusChampions2026 wiki! 
-### All class reading notes will be found here.
 
-
-
-![UofA Mall](images/campus_overview.jpeg)
 
 <p><img src="https://upload.wikimedia.org/wikipedia/commons/a/a6/University_of_Arizona_mall.jpg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=original" width=500>
 
+As the Assessment & Evaluation Analyst for the Dean of Students Office (DOS), I serve as the office's primary assessment and institutional data professional, supporting a diverse portfolio of student programs and services. My role spans the full assessment cycle—from identifying outcomes and designing surveys to integrating institutional data, analyzing quantitative and qualitative findings, developing interactive dashboards, and communicating results through reports and presentations.
 
-<p><img src="https://images.ctfassets.net/ub3bwfd53mwy/5zi8myLobtihb1cWl3tj8L/45a40e66765f26beddf7eeee29f74723/6_Image.jpg?w=750" width=500>
+I partner with program directors and staff across the Dean of Students Office to transform data into actionable insights that improve student programs, strengthen strategic decision-making, and demonstrate the impact of our work on student success and wellbeing. Because I collaborate with nearly every DOS unit, I have a unique perspective on both the opportunities and challenges of assessment across Student Affairs. Much of my work focuses on building assessment capacity—helping colleagues ask meaningful questions, collect quality evidence, interpret findings responsibly, and communicate impact to university leadership and external stakeholders.
 
-**Image credit:** [[Kaelee Nelson]]((https://www.pawlicy.com/author/kaelee-nelson/)). [Pawlicy.com](https://www.pawlicy.com/).
+As AI becomes increasingly integrated into higher education, I see an opportunity to extend this role beyond traditional assessment. Rather than replacing professional expertise, AI can serve as a powerful partner throughout the assessment cycle, reducing administrative workload, enhancing data analysis, improving reporting efficiency, and allowing Student Affairs professionals to spend more time supporting students. My goal is to help the Dean of Students Office adopt AI responsibly by developing practical workflows, governance, and training that enable staff to use AI ethically, effectively, and in ways that strengthen evidence-informed decision-making.
 
-https://upload.wikimedia.org/wikipedia/commons/a/a6/University_of_Arizona_mall.jpg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=original
+Ultimately, my role is not simply to analyze data, but to help the Dean of Students Office use evidence, and now AI, to better understand students, improve programs, and advance student success.
+
+I am excited to join the AI Campus Champions Cohort 2026 and look forward to learning from campus partners.
+
+
+***
+
+
+Here you will find all my learning experiences from the [Summer 2026 program](https://github.com/UA-AI2S/AI-Champions/wiki).
+
 
 
