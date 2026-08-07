@@ -3,7 +3,7 @@
 
 ![UA Mall](images/campus_overview.jpeg)
 
-![Description](images/my%20image.png)
+![UofA Mall](images/my%20image.png)
 
 
 
