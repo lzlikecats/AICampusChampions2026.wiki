@@ -1,9 +1,11 @@
 ## Welcome to my AICampusChampions2026 wiki! 
 ### All class reading notes will be found here.
 
-![UA Mall](images/UA_mall.webp)
+![UA Mall](images/campus_overview.jpeg)
 
 ![Description](images/my%20image.png)
+
+
 
 <p><img src="https://images.ctfassets.net/ub3bwfd53mwy/5zi8myLobtihb1cWl3tj8L/45a40e66765f26beddf7eeee29f74723/6_Image.jpg?w=750" width=500>
 
