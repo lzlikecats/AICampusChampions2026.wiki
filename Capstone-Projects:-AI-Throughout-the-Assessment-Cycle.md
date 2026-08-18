@@ -33,6 +33,7 @@ This AI initiative isn't one-size-fits-all. We've built in specific protections 
 * Days 1–30: Pilot AI-assisted survey design and qualitative analysis with the Student Assistance program, using UA GenAI (Claude) for theme identification in narrative case reports.
 * Days 31–60: Bring Student Assistance pilot results to the Dean of Students for sign-off to expand; present workflow and lessons learned to Student Affairs assessment colleagues at monthly meeting; begin drafting the DOS AI Data Protocol with IT/Data Governance for Copilot and Qualtrics AI features (barrier type: institutional approval/governance — formalizing what's already informally working).
 * Days 61–90: Onboard Blue Chip and VETS program staff for AI-assisted qualitative synthesis and report drafting, applying equity safeguards (qualitative-first for Blue Chip, plain-language review for VETS programs); compile results from all three pilots (VETS, Blue Chip, Student Assistance) into a summary report for DOS leadership (barrier type: equity/capacity — testing whether safeguards hold across programs with different data maturity and staff AI fluency).
+***
 
 
 <p><img src="https://github.com/lzlikecats/AICampusChampions2026/blob/main/images/Screenshot%202026-08-07%20at%2012.09.50%20PM.png" width=1000>
