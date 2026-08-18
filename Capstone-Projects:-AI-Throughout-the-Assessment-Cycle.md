@@ -1,11 +1,6 @@
 
-## Lin Zhang | AI Campus Champions, Summer 2026
+## Lin Zhang | AI Campus Champions Cohort, Summer 2026
 
-<p><img src="https://github.com/lzlikecats/AICampusChampions2026/blob/main/images/Screenshot%202026-08-07%20at%2012.09.50%20PM.png" width=1000>
-<p><img src="https://github.com/lzlikecats/AICampusChampions2026/blob/main/images/Screenshot%202026-08-07%20at%2012.10.15%20PM.png" width=1000>
-<p><img src="https://github.com/lzlikecats/AICampusChampions2026/blob/main/images/Screenshot%202026-08-07%20at%2012.10.37%20PM.png" width=1000>
-<p><img src="https://github.com/lzlikecats/AICampusChampions2026/blob/main/images/Screenshot%202026-08-07%20at%2012.11.18%20PM.png" width=1000>
-<p><img src="https://github.com/lzlikecats/AICampusChampions2026/blob/main/images/Screenshot%202026-08-07%20at%2012.11.40%20PM.png" width=1000>
 
 ### Elevator Pitch
 ***
@@ -26,3 +21,22 @@ This initiative uses UA-approved GenAI (Claude) and Microsoft Copilot to assist 
 ### Equity Considerations
 ***
 This AI initiative isn't one-size-fits-all. We've built in specific protections for the students and staff most at risk of being left behind or harmed by automation. For example, for the students using the Pantry, we're protecting their privacy carefully. For staff new to AI, we're offering peer support, not mandatory training. And for conduct cases — full stop — AI stays out. Our job is to make sure this tool serves the students and staff who need it most, and doesn't inadvertently create new barriers.
+
+### Success Metrics
+***
+* Staff adoption: 50% of DOS staff and student employees actively using AI tools in at least one assessment task within 90 days
+* Human review compliance: 100% of AI-assisted reports and student-facing communications reviewed and approved by a human before distribution, verified monthly
+* Time saved: 20%+ reduction in time spent on report drafting and qualitative analysis within 120 days.
+
+### 90-Day Rollout
+***
+* Days 1–30: Pilot AI-assisted survey design and qualitative analysis with the Student Assistance program, using UA GenAI (Claude) for theme identification in narrative case reports.
+* Days 31–60: Bring Student Assistance pilot results to the Dean of Students for sign-off to expand; present workflow and lessons learned to Student Affairs assessment colleagues at monthly meeting; begin drafting the DOS AI Data Protocol with IT/Data Governance for Copilot and Qualtrics AI features (barrier type: institutional approval/governance — formalizing what's already informally working).
+* Days 61–90: Onboard Blue Chip and VETS program staff for AI-assisted qualitative synthesis and report drafting, applying equity safeguards (qualitative-first for Blue Chip, plain-language review for VETS programs); compile results from all three pilots (VETS, Blue Chip, Student Assistance) into a summary report for DOS leadership (barrier type: equity/capacity — testing whether safeguards hold across programs with different data maturity and staff AI fluency).
+
+
+<p><img src="https://github.com/lzlikecats/AICampusChampions2026/blob/main/images/Screenshot%202026-08-07%20at%2012.09.50%20PM.png" width=1000>
+<p><img src="https://github.com/lzlikecats/AICampusChampions2026/blob/main/images/Screenshot%202026-08-07%20at%2012.10.15%20PM.png" width=1000>
+<p><img src="https://github.com/lzlikecats/AICampusChampions2026/blob/main/images/Screenshot%202026-08-07%20at%2012.10.37%20PM.png" width=1000>
+<p><img src="https://github.com/lzlikecats/AICampusChampions2026/blob/main/images/Screenshot%202026-08-07%20at%2012.11.18%20PM.png" width=1000>
+<p><img src="https://github.com/lzlikecats/AICampusChampions2026/blob/main/images/Screenshot%202026-08-07%20at%2012.11.40%20PM.png" width=1000>
