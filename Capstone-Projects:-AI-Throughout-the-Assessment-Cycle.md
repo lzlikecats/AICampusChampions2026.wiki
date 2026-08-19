@@ -4,7 +4,7 @@
 
 ### Elevator Pitch
 ***
-As the sole assessment analyst supporting nine programs/services at UA, I'm piloting an AI-assisted approach using our institutionally approved Claude Sonnet and Microsoft 365 tools to transform how we collect, synthesize, and report student data. The goal: faster insights, stronger program decisions, and a clearer picture of our impact, especially for our most vulnerable student populations.
+As the sole assessment analyst supporting nine programs/services at DOS, I'm piloting an AI-assisted approach using our institutionally approved Claude Sonnet and Microsoft 365 tools to transform how we collect, synthesize, and report student data. The goal: faster insights, stronger program decisions, and a clearer picture of our impact, especially for our most vulnerable student populations.
 
 ### Problem Statement
 ***
